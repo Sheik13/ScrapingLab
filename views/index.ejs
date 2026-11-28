@@ -1,0 +1,42 @@
+<!-- Home.ejs -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home Page</title>
+    <style type="text/css" media="screen">
+        body {
+            background-color: rgb(244, 200, 255);
+        }
+        p{
+            font-family: Georgia, 'Times New Roman', Times, serif;
+        }
+        h1{
+            font-family: 'Courier New', Courier, monospace;
+            font-size: larger;
+        }
+
+        img{
+            display: block;
+            margin: auto;
+        }
+
+        div{
+            text-align: left;
+            column-count: 2;
+            white-space: pre-line;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1><%= data.title %></h1>
+
+     <img src="<%= data.pic %>" alt="cat">
+
+    <div>
+        <p><%= data.para1 %></p>
+    </div>
+
+</body>
